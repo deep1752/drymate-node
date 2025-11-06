@@ -5,7 +5,7 @@ const Admin = require('../models/Admin');
 const getAllAdmins = async (req, res) => {
   try {
     const { page = 1, limit = 10, search = '' } = req.query;
-    
+
     const query = search ? {
       $or: [
         { name: { $regex: search, $options: 'i' } },
@@ -113,21 +113,21 @@ const createAdmin = async (req, res) => {
 const updateAdmin = async (req, res) => {
   try {
     const { admin_id } = req.params;
-    const { 
-      name, 
-      email, 
-      permissions, 
-      isActive, 
-      mobile, 
-      address, 
-      twitterLink, 
-      linkedinLink, 
-      fbLink, 
-      instaLink, 
-      youtubeLink, 
-      experienceInYear, 
-      completeProjectNumbers, 
-      happyClientNumbers 
+    const {
+      name,
+      email,
+      permissions,
+      isActive,
+      mobile,
+      address,
+      twitterLink,
+      linkedinLink,
+      fbLink,
+      instaLink,
+      youtubeLink,
+      experienceInYear,
+      completeProjectNumbers,
+      happyClientNumbers
     } = req.body;
 
     const updateData = {};

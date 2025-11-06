@@ -1,0 +1,13 @@
+node_modules
+.env.local
+.env.development
+.env.test
+.git
+.gitignore
+README.md
+docs/
+postman/
+scripts/
+mysqlDB/
+server.js
+test-api.js
